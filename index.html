@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion Mart - AI Stylist</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-tshirt"></i>
+                    <span>Fashion Mart</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#features" class="nav-link">Features</a></li>
+                    <li><a href="#video-showcase" class="nav-link">Videos</a></li>
+                    <li><a href="#wardrobe" class="nav-link">Wardrobe</a></li>
+                    <li><a href="#recommendations" class="nav-link">AI Stylist</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                </ul>
+                <div class="auth-buttons">
+                    <a href="login.html" class="login-btn">Sign In</a>
+                    <a href="register.html" class="register-btn">Sign Up</a>
+                </div>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <!-- Branding - Top Left 
+            <div class="hero-branding">
+                <div class="brand-logo">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="brand-name">Fashion Mart</span>
+                </div>
+            </div>-->
+
+            <!-- Main Content -->
+            <div class="hero-content">
+                <!-- AI-Powered Tagline -->
+                <div class="ai-tagline">
+                    <span class="tagline-pill">✨ AI-Powered Fashion Intelligence →</span>
+                </div>
+
+                <!-- Main Headline -->
+                <h1 class="hero-title">
+                    Your Personal <span class="ai-highlight">AI Stylist</span>
+                </h1>
+
+                <!-- Description -->
+                <div class="hero-description">
+                    <p class="description-text">
+                        Upload your wardrobe → get outfit recommendations → chat with AI stylist → share with community.
+                    </p>
+                    <p class="ai-powered-text">
+                        powered by cutting-edge AI
+                    </p>
+                </div>
+
+                <!-- CTA Button - Top Right -->
+                <div class="hero-cta">
+                    <button class="cta-button" onclick="scrollToRecommendations()">
+                        Get Started
+                    </button>
+                </div>
+            </div>
+
+            <!-- Hero Visual -->
+            <div class="hero-visual">
+                <div class="fashion-showcase">
+                    <div class="outfit-card">
+                        <div class="outfit-image">
+                            <img 
+                                src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=600&h=400&fit=crop&q=80&auto=format&fm=webp" 
+                                srcset="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=300&h=200&fit=crop&q=80&auto=format&fm=webp 300w,
+                                        https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=600&h=400&fit=crop&q=80&auto=format&fm=webp 600w,
+                                        https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=900&h=600&fit=crop&q=80&auto=format&fm=webp 900w"
+                                sizes="(max-width: 768px) 300px, (max-width: 1200px) 600px, 900px"
+                                alt="Casual Look" 
+                                class="high-quality-img"
+                                loading="lazy">
+                        </div>
+                        <div class="outfit-info">
+                            <h3>Casual Look</h3>
+                            <p>Perfect for everyday</p>
+                        </div>
+                    </div>
+                    <div class="outfit-card">
+                        <div class="outfit-image">
+                            <img src="casual.jpg"/>
+                                srcset="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=200&fit=crop&q=80&auto=format&fm=webp 300w,
+                                        https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&h=400&fit=crop&q=80&auto=format&fm=webp 600w,
+                                        https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=900&h=600&fit=crop&q=80&auto=format&fm=webp 900w"
+                                sizes="(max-width: 68px) 300px, (max-width: 1200px) 600px, 900px"
+                                alt="Formal Style" 
+                                class="high-quality-img"
+                                loading="lazy">
+                        </div>
+                        <div class="outfit-info">
+                            <h3>Formal Style</h3>
+                            <p>Professional elegance</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose Fashion Mart?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI-Powered</h3>
+                    <p>Advanced machine learning algorithms analyze your preferences and suggest perfect outfits</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile First</h3>
+                    <p>Responsive design that works perfectly on all devices and screen sizes</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Style Analysis</h3>
+                    <p>Comprehensive style analysis based on your body type, preferences, and lifestyle</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shopping-bag"></i>
+                    </div>
+                    <h3>Smart Shopping</h3>
+                    <p>Get recommendations for where to buy the suggested items at the best prices</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Showcase Section -->
+    <section id="video-showcase" class="video-showcase">
+        <div class="container">
+            <h2 class="section-title">Fashion in Motion</h2>
+            <div class="video-gallery">
+                <div class="video-item">
+                    <div class="video-wrapper">
+                        <video controls poster="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&h=600&fit=crop&q=80&auto=format&fm=webp">
+                            <source src="https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <div class="video-overlay-content">
+                            <h3>Fashion Trends 2024</h3>
+                            <p>Discover the latest fashion trends</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="video-item">
+                    <div class="video-wrapper">
+                        <video controls poster="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=800&h=600&fit=crop&q=80&auto=format&fm=webp">
+                            <source src="https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_2mb.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <div class="video-overlay-content">
+                            <h3>Style Guide</h3>
+                            <p>Learn how to style your outfits</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="video-item">
+                    <div class="video-wrapper">
+                        <video controls poster="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=800&h=600&fit=crop&q=80&auto=format&fm=webp">
+                            <source src="https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_5mb.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <div class="video-overlay-content">
+                            <h3>AI Styling Demo</h3>
+                            <p>See our AI in action</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wardrobe Upload Section -->
+    <section id="wardrobe" class="wardrobe">
+        <div class="container">
+            <h2 class="section-title">Upload Your Wardrobe</h2>
+            <div class="wardrobe-upload">
+                <div class="upload-area" id="upload-area">
+                    <div class="upload-content">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                        <h3>Upload Your Clothes</h3>
+                        <p>Drag and drop your clothing images here or click to browse</p>
+                        <input type="file" id="file-input" multiple accept="image/*" style="display: none;">
+                        <button class="upload-btn" onclick="document.getElementById('file-input').click()">
+                            <i class="fas fa-plus"></i> Browse Images
+                        </button>
+                    </div>
+                </div>
+                <div class="uploaded-images" id="uploaded-images">
+                    <!-- Uploaded images will appear here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Recommendations Section -->
+    <section id="recommendations" class="recommendations">
+        <div class="container">
+            <h2 class="section-title">AI Style Recommendations</h2>
+            <div class="recommendation-form">
+                <div class="form-group">
+                    <label for="style-preference">Style Preference</label>
+                    <select id="style-preference" class="form-input">
+                        <option value="">Select your style</option>
+                        <option value="casual">Casual</option>
+                        <option value="formal">Formal</option>
+                        <option value="streetwear">Streetwear</option>
+                        <option value="vintage">Vintage</option>
+                        <option value="minimalist">Minimalist</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="occasion">Occasion</label>
+                    <select id="occasion" class="form-input">
+                        <option value="">Select occasion</option>
+                        <option value="work">Work</option>
+                        <option value="date">Date Night</option>
+                        <option value="party">Party</option>
+                        <option value="casual">Casual Outing</option>
+                        <option value="formal">Formal Event</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="budget">Budget Range</label>
+                    <select id="budget" class="form-input">
+                        <option value="">Select budget</option>
+                        <option value="low">$0 - $50</option>
+                        <option value="medium">$50 - $200</option>
+                        <option value="high">$200+</option>
+                    </select>
+                </div>
+                <button class="recommend-button" onclick="generateRecommendations()">
+                    <i class="fas fa-magic"></i>
+                    Get AI Recommendations
+                </button>
+            </div>
+            
+            <div id="recommendations-results" class="recommendations-results" style="display: none;">
+                <h3>Your Personalized Recommendations</h3>
+                <div class="outfits-grid" id="outfits-grid">
+                    <!-- AI recommendations will be populated here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About Fashion Mart</h2>
+                    <p>Fashion Mart is revolutionizing the way people discover and choose their clothing. Our AI-powered platform analyzes your personal style, body type, and preferences to provide personalized fashion recommendations that help you look and feel your best.</p>
+                    <p>Whether you're looking for a casual weekend outfit or a formal business ensemble, our intelligent system learns from your choices to provide increasingly accurate and helpful suggestions.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat">
+                        <h3>10K+</h3>
+                        <p>Happy Users</p>
+                    </div>
+                    <div class="stat">
+                        <h3>95%</h3>
+                        <p>Accuracy Rate</p>
+                    </div>
+                    <div class="stat">
+                        <h3>24/7</h3>
+                        <p>AI Assistant</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <i class="fas fa-tshirt"></i>
+                        <span>Fashion Mart</span>
+                    </div>
+                    <p>Your personal AI stylist for the modern world</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#recommendations">AI Stylist</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-envelope"></i> info@fashionmart.com</p>
+                    <p><i class="fas fa-phone"></i> +91 9405344319</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Fashion Mart. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
